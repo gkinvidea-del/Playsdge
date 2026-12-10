@@ -1,32 +1,14 @@
 [
     {
-        "device_id": "5ef982094a045e31",
+        "device_id": "device123",
         "key": "key12345",
-        "expirydate": "31-12-2026",
+        "expirydate": "31-12-2025",
         "Allowoffline": true
     },
     {
-        "device_id": "fead1250e003f198",
+        "device_id": "device456",
         "key": "key67890",
-        "expirydate": "15-12-2026",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "016d89872b743230",
-        "key": "key67890",
-        "expirydate": "15-12-2026",
-        "Allowoffline": true
-        },
-    {
-        "device_id": "0e33b2009d6431d8",
-        "key": "key1234",
-        "expirydate": "30-12-2026",
-        "Allowoffline": true
-        },
-    {
-        "device_id": "09e068f0725c5596",
-        "key": "key1234",
-        "expirydate": "30-12-2026",
-        "Allowoffline": true
+        "expirydate": "15-06-2025",
+        "Allowoffline": false
     }
 ]
