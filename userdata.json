@@ -6,9 +6,9 @@
         "Allowoffline": true
     },
     {
-        "device_id": "1¹1111",
+        "device_id": "d89e3bd87eac9db3",
         "key": "key67890",
-        "expirydate": "15-06-2025",
-        "Allowoffline": false
+        "expirydate": "31-12-2026",
+        "Allowoffline": true
     }
 ]
